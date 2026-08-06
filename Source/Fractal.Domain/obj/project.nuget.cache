@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "FWH6O1pemlQ=",
+  "success": true,
+  "projectFilePath": "/home/mateus/Documentos/projects/Fractal/Source/Fractal.Domain/Fractal.Domain.csproj",
+  "expectedPackageFiles": [
+    "/home/mateus/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.10/microsoft.aspnetcore.app.ref.10.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}

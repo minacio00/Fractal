@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Source/">
+    <Project Path="Source/Fractal.Domain/Fractal.Domain.csproj" />
+    <Project Path="Source/Fractal.Worker/Fractal.Worker.csproj" />
+  </Folder>
+</Solution>
